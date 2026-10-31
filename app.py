@@ -9,7 +9,7 @@ import time
 from pathlib import Path
 
 st.set_page_config(
-    page_title="EstateIQ | Property Price Prediction",
+    page_title="Property Price Prediction",
     page_icon="🏡",
     layout="wide",
     initial_sidebar_state="expanded"
