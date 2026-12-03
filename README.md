@@ -228,6 +228,8 @@ Property-Price-Prediction/
 ├── Test Data .png
 ├── About Application.png
 │
+├── PropertyPricePrediction Documentation.pdf 
+│
 └── README.md
 ```
 
